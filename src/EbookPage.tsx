@@ -4,6 +4,7 @@ import { CoupangBanner } from "./CoupangBanner";
 import { linkIdForHref } from "./linkCatalog";
 import { SiteLinkCard } from "./SiteLinkCard";
 import { VisitCounter } from "./VisitCounter";
+import { TrafficLightPromo } from "./TrafficLightPromo";
 
 const EBOOKS = [
   {
@@ -67,7 +68,9 @@ export function EbookPage() {
   }, []);
 
   return (
-    <div className="page-shell">
+    <>
+      <TrafficLightPromo />
+      <div className="page-shell">
       <div className="bio-card">
         <header className="hero">
           <div className="avatar" aria-hidden="true">
@@ -120,5 +123,6 @@ export function EbookPage() {
         </nav>
       </footer>
     </div>
+    </>
   );
 }

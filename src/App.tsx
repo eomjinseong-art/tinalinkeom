@@ -9,6 +9,7 @@ import { EbookPage } from "./EbookPage";
 import { hubLinks } from "./linkCatalog";
 import { LinkHub, MissingNumberPage } from "./LinkHub";
 import { destinationForPath } from "./shortLinks";
+import { TrafficLightPromo } from "./TrafficLightPromo";
 import { VisitCounter } from "./VisitCounter";
 import "./App.css";
 
@@ -196,7 +197,9 @@ function SiteFooter() {
 
 function HomePage() {
   return (
-    <div className="page-shell">
+    <>
+      <TrafficLightPromo />
+      <div className="page-shell">
       <div className="bio-card">
         <header className="hero">
           <div className="avatar" aria-hidden="true">
@@ -212,6 +215,7 @@ function HomePage() {
       </div>
       <SiteFooter />
     </div>
+    </>
   );
 }
 
@@ -227,7 +231,9 @@ function ContentPage({ initial }: { initial: Awaited<ReturnType<typeof client.qu
   const isAbout = slug === "about";
 
   return (
-    <div className="page-shell">
+    <>
+      <TrafficLightPromo />
+      <div className="page-shell">
       <div className="bio-card">
         <header className="hero">
           <div className="avatar" aria-hidden="true">
@@ -245,6 +251,7 @@ function ContentPage({ initial }: { initial: Awaited<ReturnType<typeof client.qu
       </div>
       <SiteFooter />
     </div>
+    </>
   );
 }
 

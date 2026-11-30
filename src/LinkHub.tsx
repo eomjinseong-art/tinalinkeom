@@ -5,6 +5,7 @@ import { parseLinkNumber } from "./shortLinks";
 import { HubAccordion } from "./HubAccordion";
 import { CoupangCard } from "./CoupangCard";
 import { SiteLinkCard } from "./SiteLinkCard";
+import { TrafficLightPromo } from "./TrafficLightPromo";
 
 const MISSING_NUMBER = "없는 번호입니다.";
 
@@ -154,7 +155,9 @@ export function LinkHub() {
 
 export function MissingNumberPage() {
   return (
-    <div className="page-shell">
+    <>
+      <TrafficLightPromo />
+      <div className="page-shell">
       <div className="bio-card">
         <header className="hero">
           <div className="avatar" aria-hidden="true">
@@ -170,5 +173,6 @@ export function MissingNumberPage() {
         </p>
       </div>
     </div>
+    </>
   );
 }

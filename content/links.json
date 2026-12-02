@@ -864,6 +864,13 @@
           "hint": "상실, 친절, 그리고 질주 · 공개된 사실과 인터뷰·작품 맥락으로 쓴 한국어 전기",
           "href": "https://tinalinkeom.vercel.app/keanu",
           "tab": "movie"
+        },
+        {
+          "id": "137",
+          "title": "나두통기타",
+          "hint": "통기타 독학 8주 · 코드 운지 그림·주법·60분 루틴·CCM 코드 진행·연습 기록 🎸",
+          "href": "https://nadoo-tonggita.vercel.app/",
+          "tab": "content"
         }
       ]
     },

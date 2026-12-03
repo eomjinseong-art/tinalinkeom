@@ -878,6 +878,13 @@
           "hint": "피아노 독학 8주 · 건반 코드 그림·CCM 반주 패턴·연습 도구·연습 기록 🎹",
           "href": "https://nadoo-piano.vercel.app/",
           "tab": "content"
+        },
+        {
+          "id": "139",
+          "title": "나두 신호등 · 자동차",
+          "hint": "자동차 유튜브를 AI가 요약 · 볼 만함/요약으로 충분/건너뛰어도 됨 신호등 · 2시간마다 갱신 🚦",
+          "href": "https://nadoo-traffic-car.vercel.app/",
+          "tab": "content"
         }
       ]
     },

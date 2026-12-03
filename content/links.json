@@ -871,6 +871,13 @@
           "hint": "통기타 독학 8주 · 코드 운지 그림·주법·60분 루틴·CCM 코드 진행·연습 기록 🎸",
           "href": "https://nadoo-tonggita.vercel.app/",
           "tab": "content"
+        },
+        {
+          "id": "138",
+          "title": "나두피아노",
+          "hint": "피아노 독학 8주 · 건반 코드 그림·CCM 반주 패턴·연습 도구·연습 기록 🎹",
+          "href": "https://nadoo-piano.vercel.app/",
+          "tab": "content"
         }
       ]
     },

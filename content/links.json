@@ -885,6 +885,34 @@
           "hint": "자동차 유튜브를 AI가 요약 · 볼 만함/요약으로 충분/건너뛰어도 됨 신호등 · 2시간마다 갱신 🚦",
           "href": "https://nadoo-traffic-car.vercel.app/",
           "tab": "content"
+        },
+        {
+          "id": "140",
+          "title": "나두 신호등 · AI툴",
+          "hint": "AI 툴·생성형 AI 유튜브를 AI가 요약 · 볼 만함/요약으로 충분/건너뛰어도 됨 신호등 · 2시간마다 갱신 🤖",
+          "href": "https://nadoo-traffic-ai.vercel.app/",
+          "tab": "content"
+        },
+        {
+          "id": "141",
+          "title": "나두 신호등 · 부동산",
+          "hint": "청약·정책·시장 유튜브를 AI가 요약 · 볼 만함/요약으로 충분/건너뛰어도 됨 신호등 · 2시간마다 갱신 🏠",
+          "href": "https://nadoo-traffic-realestate.vercel.app/",
+          "tab": "content"
+        },
+        {
+          "id": "142",
+          "title": "나두 신호등 · 코인",
+          "hint": "코인 유튜브를 AI가 요약 · 신호등 판정 · 투자 권유 아님 · 2시간마다 갱신 🪙",
+          "href": "https://nadoo-traffic-coin.vercel.app/",
+          "tab": "content"
+        },
+        {
+          "id": "143",
+          "title": "나두 신호등 · IT리뷰",
+          "hint": "스마트폰·노트북 리뷰 유튜브를 AI가 요약 · 볼 만함/요약으로 충분/건너뛰어도 됨 신호등 · 2시간마다 갱신 📱",
+          "href": "https://nadoo-traffic-it.vercel.app/",
+          "tab": "content"
         }
       ]
     },

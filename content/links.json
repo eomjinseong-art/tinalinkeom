@@ -913,6 +913,13 @@
           "hint": "스마트폰·노트북 리뷰 유튜브를 AI가 요약 · 볼 만함/요약으로 충분/건너뛰어도 됨 신호등 · 2시간마다 갱신 📱",
           "href": "https://nadoo-traffic-it.vercel.app/",
           "tab": "content"
+        },
+        {
+          "id": "144",
+          "title": "파킹 생각난다",
+          "hint": "주차한 곳, 사진 한 장으로 생각난다 · 층·구역·번호 3번 터치 저장·사진 인식·기계식/주차타워·오프라인 🚗",
+          "href": "https://oh-there-app.vercel.app/",
+          "tab": "content"
         }
       ]
     },

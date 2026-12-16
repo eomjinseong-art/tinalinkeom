@@ -62,7 +62,7 @@
     },
     {
       "title": "나두 패밀리",
-      "intro": "나두 — 나의 모든 일상을 AI와 함께. 공부·운동·자동차·영화·고양이·쇼핑·컨텐츠·게임·블로그·유튜브·틱톡까지, 하루를 AI와 같이 채워요.",
+      "intro": "나두 — 나의 모든 일상을 AI와 함께. 공부·운동·자동차·영화·고양이·쇼핑·컨텐츠·게임·블로그·유튜브까지, 하루를 AI와 같이 채워요.",
       "tabs": [
         {
           "key": "language",
@@ -140,13 +140,6 @@
           "emoji": "▶️",
           "color": "#d4312f",
           "hint": "AI와 만드는 유튜브 채널"
-        },
-        {
-          "key": "tiktok",
-          "title": "나두틱톡",
-          "emoji": "🎵",
-          "color": "#1f1f2e",
-          "hint": "AI와 만드는 틱톡 숏폼"
         }
       ],
       "links": [
@@ -786,21 +779,24 @@
           "title": "나두 Ai",
           "hint": "틱톡 @nadooai",
           "href": "https://www.tiktok.com/@nadooai",
-          "tab": "tiktok"
+          "tab": "youtube",
+          "hidden": true
         },
         {
           "id": "76",
           "title": "숨숨마을",
           "hint": "틱톡 @sumsumvill",
           "href": "https://www.tiktok.com/@sumsumvill",
-          "tab": "tiktok"
+          "tab": "youtube",
+          "hidden": true
         },
         {
           "id": "77",
           "title": "아브아르(AVOIR)",
           "hint": "틱톡 @seoulspill2 · OOTD",
           "href": "https://www.tiktok.com/@seoulspill2",
-          "tab": "tiktok"
+          "tab": "youtube",
+          "hidden": true
         },
         {
           "id": "78",
